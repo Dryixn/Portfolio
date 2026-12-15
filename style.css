@@ -1,360 +1,584 @@
+:root {
+    --cereja: #D9385A;
+    --morango: #FF85A1;
+    --branco: #FFF9FB;
+    --preto: #1C1219;
+    --rosa: #FFE3EC;
+    --estrela: #FFE680;
+    --nevoa: #EAE2E5;
+    --grafite: #6E5D64;
+    --vinho: #5B1227;
+    --sangria: #4A0E1F;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
-    padding-top: 120px;
-    background-color: #4A0011;
+    background-color: var(--preto);
 }
 
-#header {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-    position: fixed;
-    top: 20px;
-    left: 30px;
-    right: 30px;
-    z-index: 1000;
-    background-color: #FFFCF6;
-    padding-top: 12px;
-    padding-bottom: 10px;
-    border-radius: 45px;
-    text-align: center;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
+html {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    overscroll-behavior: none;
+    scroll-snap-type: none;
+    scroll-behavior: auto;
 }
 
-#btn-person {
-    background-color: #FFFCF6;
-    border: none;
-    font-size: 24px;
-    cursor: pointer;
-    font-size: 40px;
-    color: #4A0011;
+html::-webkit-scrollbar {
+    display: none;
 }
 
-#btn-games, #btn-Model3D, #btn-PixelArt, #btn-About {
-    background-color: #FFFCF6;
-    border: none;
-    font-size: 38px;
-    cursor: pointer;
-    color: #4A0011;
-    font-family: 'Dongle', sans-serif;
+.secao2 {
+    min-height: 100vh;
+    min-height: 100dvh;
 }
 
-#btn-person, #btn-games, #btn-Model3D, #btn-PixelArt, #btn-About {
-    transition: color 0.3s ease;
-}
-
-#btn-person:hover, #btn-games:hover, #btn-Model3D:hover, #btn-PixelArt:hover, #btn-About:hover {
-    transform: scale(1.15);
-}
-
-[id^="Game-"], [id^="Model3D-"], [id^="PixelArt-"], #About {
-  scroll-margin-top: 120px;
-}
-
-#top {
-    width: fit-content;
-    margin: 150px auto 0;
-    margin-bottom: 200px;
-}
-
-.portfolio-title {
-    font-family: 'League Script', cursive;
-    font-size: 200px;
-    color: #F5D0D0;
-    text-align: left;
-    margin: 0;
-    line-height: 1;
-}
-
-.portfolio-subtitle {
-    font-family: 'League Script', cursive;
-    font-size: 30px;
-    color: #F5D0D0;
-    text-align: right;
-    margin: 0;
-}
-
-.section {
-    scroll-margin-top: 120px;
-}
-
-#Game-ColoredWitch {
-    background-color: #FFFCF6;
-    margin-top: 10px;
-    margin-left: 100px;
-    margin-right: 100px;
-    padding-top: 10px;
-    margin-bottom: 50px;
-    padding-bottom: 10px;
-    border-radius: 45px;
-    text-align: center;
-    color: #4A0011;
-}
-
-.project-title {
-    font-family: 'Dongle', sans-serif;
-    font-size: 42px;
-    color: #4A0011;
-    text-align: center;
-    margin: 10px 10px;
-    line-height: 1;
-}
-
-.game-description {
-    display: flex;
-    align-items: center;
-    justify-content: column;
-    gap: 20px;
-    padding: 20px;
-}
-
-.project-image {
-    max-width: 600px;
-    height: auto;
-    border-radius: 20px;
-    border: 6px solid transparent;
-
-    background-image:
-    linear-gradient(#4A0011, #4A0011),
-    repeating-linear-gradient(45deg, #F5D0D0, #F5D0D0 30px, #4A0011 30px, #4A0011 60px);
-
-    background-origin: border-box;
-    background-clip: padding-box, border-box;
-}
-
-.description {
-    font-family: 'Dongle', sans-serif;
-    font-size: 28px;
-    color: #4A0011;
-    text-align: justify;
-    font-weight: bold;
-}
-
-.more-images-carousel {
+/* ---------- Seção 1 ---------- */
+.secao1 {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 52vw;
     overflow: hidden;
-    padding-bottom: 20px;
-    margin: 0 40px;
-    /*display: flex;
-    justify-content: space-around;
-    margin-top: 20px;
-    align-items: center;
-    gap: 20px;
-    width: 100%;*/
-
-    -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-    mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-}
-
-.track {
+    position: relative;
+    z-index: 3;
     display: flex;
-    width: max-content;
-    animation: girar 30s linear infinite;
+    flex-direction: column;
+    align-items: center;
+
+    background:
+    radial-gradient(circle at 20% 15%, var(--preto), transparent 75%),
+    radial-gradient(circle at 80% 85%, var(--preto), transparent 40%),
+    radial-gradient(circle at 60% 40%, var(--cereja), transparent 20%),
+    var(--preto);
+
+    border-radius: 1% 1% 0 0;
+    border: 1px solid var(--sangria);
+    box-shadow:
+    inset 0 0 clamp(10px, 2vw, 18px) 7px var(--sangria),
+    inset 0 0 clamp(10px, 4vw, 40px) 9px var(--vinho);
 }
 
-.more-images-carousel:hover .track {
-    animation-play-state: paused;
-}
-
-.more-images {
-    flex-shrink: 0;
-    width: 200px;
-    height: 200px;
-    margin-right: 24px;
-    object-fit: contain;
-    image-rendering: pixelated;
-    border-radius: 20px;
-    border: 6px solid transparent;
+.secao1::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
 
     background-image:
-    linear-gradient(#4A0011, #4A0011),
-    repeating-linear-gradient(45deg, #F5D0D0, #F5D0D0 30px, #4A0011 30px, #4A0011 60px);
+    radial-gradient(2.5px 2.5px at 12% 5%,  var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 36% 7%,      var(--estrela) 60%, transparent 70%),
+    radial-gradient(3px 3px at 61% 3%,      var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 89% 6%,      var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 14% 16%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2.5px 2.5px at 40% 13%, var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 66% 17%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 86% 14%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(3px 3px at 9% 26%,      var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 33% 24%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 59% 27%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2.5px 2.5px at 91% 23%, var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 15% 34%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 38% 37%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(3.5px 3.5px at 64% 33%, var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 84% 36%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2.5px 2.5px at 11% 46%, var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 36% 43%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 60% 47%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 88% 44%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 16% 54%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(3px 3px at 41% 57%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 67% 53%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2.5px 2.5px at 85% 56%, var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 8% 66%,      var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 34% 64%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2.5px 2.5px at 58% 67%, var(--estrela) 60%, transparent 70%),
+    radial-gradient(3px 3px at 90% 63%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(3.5px 3.5px at 13% 76%, var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 39% 73%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 63% 77%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 87% 74%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 10% 84%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2.5px 2.5px at 37% 87%, var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 65% 83%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 89% 86%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 15% 96%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(3px 3px at 42% 93%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2px 2px at 60% 97%,     var(--estrela) 60%, transparent 70%),
+    radial-gradient(2.5px 2.5px at 84% 94%, var(--estrela) 60%, transparent 70%);
 
-    background-origin: border-box;
-    background-clip: padding-box, border-box;
+    animation: brilho 4s ease-in-out infinite alternate;
 }
 
-@keyframes girar {
-  to { transform: translateX(-50%); }
+@keyframes brilho {
+    from { opacity: 1; }
+    to   { opacity: 0.75; }
 }
 
-#phone3D {
-    background-color: #FFFCF6;
-    margin: 10px 100px;
-    padding: 10px;
-    border-radius: 45px;
+#portfolio-titulo {
+    position: absolute;
+    top: 42%;
+    left: 50%;
+    transform: translate(-50%, -50%) scaleX(1.25);
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+    white-space: nowrap;
+    pointer-events: none;
     text-align: center;
-    color: #4A0011;
+
+    font-family: "Updock", cursive;
+    font-size: min(28vw, 56vh);
+
+    color: transparent;
+    text-shadow:
+    0 0 2.5px var(--branco),
+    0 0 20px var(--morango),
+    0 0 20px var(--cereja);
 }
 
-.models-grid {
+/* ---------- Palco e personagem ---------- */
+.palco1 {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
     display: flex;
-    align-items: center;
-    gap: 30px;
-    padding: 20px;
+    justify-content: left;
+    align-items: flex-end;
+    padding: 0 20px;
+    pointer-events: none;
 }
 
-.model-container {
-    flex: 0 0 600px;
+.palco > * {
+    pointer-events: auto;
+}
+
+.personagem {
+    --frames: 6;
+    --tam: 96px;
+    --zoom: 8;
+
+    width: calc(var(--tam) * var(--zoom));
+    height: calc(var(--tam) * var(--zoom));
+
+    background-image: url("Personagem/personagem.png");
+    background-size: calc(var(--tam) * var(--frames) * var(--zoom)) calc(var(--tam) * var(--zoom));
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+
+    animation: parado 1.8s steps(var(--frames)) infinite;
+}
+
+@keyframes parado {
+    from { background-position: 0 0; }
+    to   { background-position: calc(var(--tam) * var(--frames) * var(--zoom) * -1) 0; }
+}
+
+/* ---------- Seção 2 ---------- */
+.secao2 {
+    overflow: hidden;
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 20px;
+    background:
+    radial-gradient(circle at 60% 20%, var(--vinho), transparent 75%),
+    radial-gradient(circle at 10% 95%, var(--morango), transparent 40%),
+    radial-gradient(circle at 40% 30%, var(--cereja), transparent 20%),
+    radial-gradient(circle at 80% 90%, var(--cereja), transparent 30%)
+    var(--sangria);
+}
+
+.secao2::before,
+.secao2::after {
+    content: "";
+    position: absolute;
+    inset: -50%;
+    pointer-events: none;
+    z-index: 0;
+    background-image: 
+    radial-gradient(2px 2px at 15% 25%, var(--grafite), transparent),
+    radial-gradient(1.5px 1.5px at 45% 80%, var(--preto), transparent),
+    radial-gradient(2.5px 2.5px at 70% 220%, var(--grafite), transparent),
+    radial-gradient(1px 1px at 85% 60%, var(--cereja), transparent);
+
+    background-size: 260px 260px;
+    animation: girar-galaxia 90s linear infinite;
+}
+
+.secao2::after {
+    background-size: 180px 180px;
+    opacity: 0.6;
+    animation-duration: 140s;
+    animation-direction: reverse;
+}
+
+.texto {
+    flex: 1 1 40%;
+    text-align: left;
+    padding-top: 10px;
+}
+
+.palco2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: relative;
+    justify-content: space-between;
+    gap: 60px;
+    z-index: 1;
+    width: 100%;
+    max-width: 1400px;
+    padding: 0 60px;
+    box-sizing: border-box;
+}
+
+.subtitulo {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    color: var(--estrela);
+}
+
+.secao2 h2 {
+    font-size: 5em;
+    margin: 10px 0 20px 0;
+    font-family: "Updock", cursive;
+    color: transparent;
+    text-shadow:
+    0 0 2.5px var(--branco),
+    0 0 20px var(--morango),
+    0 0 20px var(--cereja);
+}
+
+.linha {
+    width: 80px;
+    height: 2px;
+    border: none;
+    background: var(--morango);
+    margin: 0 0 25px 0;
+}
+
+.palco2 p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: left;
+    color: var(--estrela);
+    text-shadow: 0 0 2.5px var(--morango);
+    font-size: clamp(1rem, 1.2vw, 1.3rem);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.video {
+    flex: 1 1 55%;
+}
+
+.video iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    height: auto;
+    display: block;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 0 40px var(--morango);
+}
+
+.carrossel {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 1400px;
+    padding: 0 60px;
+    margin-top: 40px;
+    box-sizing:content-box;
+}
+
+.faixa {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 10px 0 80px;
+}
+
+.faixa::-webkit-scrollbar {
+    display: none;
+}
+
+.faixa img {
+    flex: 0 0 auto;
+    height: 240px;
+    width: auto;
     max-width: 100%;
-    text-align: center;
+    object-fit: contain;
+    scroll-snap-align: start;
+    border-radius: 14px;
+    box-shadow: 0 0 20px var(--vinho);
+    image-rendering: pixelated;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.seta {
+    position: absolute;
+    align-items: center;
+    top: 42%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 44px;
+    height: 44px;
+    border: none;
+    z-index: 3;
+    background: none;
+    color: var(--estrela);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.seta:hover {
+    transform: translateY(-50%) scale(1.1);
+}
+
+.seta.esquerda { left: 8px; }
+.seta.direita  { right: 8px; }
+
+/* ---------- Seção 3 ---------- */
+
+.secao3 {
+    overflow: hidden;
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 20px;
+
+    background:
+    radial-gradient(circle at 60% 20%, var(--sangria), transparent 75%),
+    radial-gradient(circle at 10% 95%, var(--morango), transparent 40%),
+    radial-gradient(circle at 40% 30%, var(--grafite), transparent 20%),
+    radial-gradient(circle at 80% 90%, var(--cereja), transparent 30%),
+    var(--nevoa);
+
+    border-radius: 1% 1% 0 0;
+    border: 1px solid var(--sangria);
+    box-shadow:
+    inset 0 0 clamp(10px, 2vw, 18px) 7px var(--sangria),
+    inset 0 0 clamp(10px, 4vw, 40px) 9px var(--vinho);
+}
+
+.secao3::before,
+.secao3::after {
+    content: "";
+    position: absolute;
+    inset: -50%;
+    pointer-events: none;
+    z-index: 0;
+    background-image: 
+    radial-gradient(2px 2px at 15% 25%, var(--estrela), transparent),
+    radial-gradient(1.5px 1.5px at 45% 80%, var(--estrela), transparent),
+    radial-gradient(2.5px 2.5px at 70% 220%, var(--estrela), transparent),
+    radial-gradient(1px 1px at 85% 60%, var(--estrela), transparent);
+
+    background-size: 260px 260px;
+    animation: girar-galaxia 90s linear infinite;
+}
+
+.palco3 {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    pointer-events: none;
+}
+
+.linhaDem {
+    display: flex;
+    flex-direction: row;
+    gap: 5cqw;
+}
+
+.divisao {
+    width: 70%;
+    height: 4px;
+    border: 2px solid var(--sangria);
+    margin: 0 0 25px 0;
+}
+
+.pixelArt {
+    flex: 0 0 auto;
+    height: 240px;
+    width: auto;
+    max-width: 100%;
+    z-index: 3;
+    image-rendering: pixelated;
+    border-radius: 6px;
+    box-shadow: 0 0 30px var(--vinho);
+    border: 2px solid var(--vinho);
+    margin-bottom: 30px;
+}
+
+/* ---------- Seção 4 ---------- */
+
+.secao4 {
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 20px;
+    padding-top: 150px;
+
+    background:
+    radial-gradient(circle at 20% 15%, var(--preto), transparent 75%),
+    radial-gradient(circle at 80% 85%, var(--preto), transparent 40%),
+    radial-gradient(circle at 60% 40%, var(--cereja), transparent 20%),
+    var(--preto);
+
+    border-radius: 1% 1% 0 0;
+    border: 1px solid var(--sangria);
+    box-shadow:
+    inset 0 0 clamp(10px, 2vw, 18px) 7px var(--sangria),
+    inset 0 0 clamp(10px, 4vw, 40px) 9px var(--vinho);
+}
+
+.secao4::before,
+.secao4::after {
+    content: "";
+    position: absolute;
+    inset: -50%;
+    pointer-events: none;
+    z-index: 0;
+    background-image: 
+    radial-gradient(2px 2px at 15% 25%, var(--nevoa), transparent),
+    radial-gradient(1.5px 1.5px at 45% 80%, var(--cereja), transparent),
+    radial-gradient(2.5px 2.5px at 70% 220%, var(--rosa), transparent);
+
+    background-size: 260px 260px;
+    animation: girar-galaxia 90s linear infinite;
+}
+
+.carrossel3D {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
 }
 
 model-viewer {
-    width: 700px;
-    height: 350px;
-    border-radius: 20px;
-    border: 6px solid transparent;
-
-    background-image:
-    linear-gradient(#4A0011, #4A0011),
-    repeating-linear-gradient(45deg, #F5D0D0, #F5D0D0 30px, #4A0011 30px, #4A0011 60px);
-
-    background-origin: border-box;
-    background-clip: padding-box, border-box;
-
+    width: 100%;
+    height: 500px;
+    border-radius: 14px;
+    background: rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 30px var(--morango);
     --poster-color: transparent;
 }
 
-#helloKitty3D {
-    background-color: #FFFCF6;
-    margin: 10px 100px;
-    padding: 10px;
-    border-radius: 45px;
-    text-align: center;
-    color: #4A0011;
+.nome-modelo {
+    margin-top: 16px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--estrela);
+    text-shadow: 0 0 2.5px var(--morango);
+    letter-spacing: 3px;
+    text-transform: uppercase;
 }
 
-#CharacterColoredWitch {
-    background-color: #FFFCF6;
-    margin: 10px 100px;
-    padding: 10px;
-    border-radius: 45px;
-    text-align: center; 
-    color: #4A0011;
-    margin-bottom: 50px;
+.carregando {
+    position: absolute;
+    left: 10%;
+    right: 10%;
+    bottom: 20px;
+    height: 6px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+    transition: opacity 0.3s;
 }
 
-#MoonPixelArt {
-    background-color: #FFFCF6;
-    margin: 10px 100px;
-    padding: 10px;
-    border-radius: 45px;
-    text-align: center;
-    color: #4A0011;
+.carregando .barra {
+    height: 100%;
+    width: 0;
+    background: var(--morango);
+    box-shadow: 0 0 10px var(--morango);
 }
 
-.pixel-art-description {
-    display: flex;
-    align-items: center;
-    justify-content: column;
-    gap: 20px;
-    padding: 20px;
+.contador {
+    margin-top: 6px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--estrela);
+    font-size: 0.9rem;
+    opacity: 0.8;
 }
 
-.pixelArt-image {
-    width: 350px;
-    height: auto;
-    border-radius: 20px;
-    border: 6px solid transparent;
+/* ---------- Rodapé ---------- */
 
-
-    background-image:
-    linear-gradient(#4A0011, #4A0011),
-    repeating-linear-gradient(45deg, #F5D0D0, #F5D0D0 30px, #4A0011 30px, #4A0011 60px);
-
-    background-origin: border-box;
-    background-clip: padding-box, border-box;
+footer a {
+    text-decoration: none;
+    color: var(--morango);
+    font-size: 1.1rem;
 }
 
-#KittyPixelArt {
-    background-color: #FFFCF6;
-    margin: 10px 100px;
-    padding: 10px;
-    border-radius: 45px;
-    text-align: center;
-    color: #4A0011;
-    margin-bottom: 90px;
+footer a:hover {
+    font-size: 1.2rem;
+    color: var(--cereja);
 }
 
-.pixelArt-Kitty {
-    width: 650px;
-    height: auto;
-    border-radius: 20px;
-    border: 6px solid transparent;
-
-    background-image:
-    linear-gradient(#4A0011, #4A0011),
-    repeating-linear-gradient(45deg, #F5D0D0, #F5D0D0 30px, #4A0011 30px, #4A0011 60px);
-
-    background-origin: border-box;
-    background-clip: padding-box, border-box;
-}
-
-.about-title {
-    font-family: 'League Script', cursive;
-    font-size: 120px;
-    color: #F5D0D0;
-    text-align: center;
-    margin: 0;
-    line-height: 1;
-}
-
-.about-description {
-    font-family: 'Dongle', sans-serif;
-    font-size: 34px;
-    color: #FFFCF6;
-    text-align: center;
-    margin: 20px 100px;
-    line-height: 1.5;
-}
-
-.about-subtitle {
-    font-family: 'League Script', cursive;
-    font-size: 70px;
-    color: #F5D0D0;
-    text-align: center;
-    margin: 50px 100px 20px;
-    line-height: 1;
-}
-
-.contact-info {
+.copyright {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    gap: 20px;
-    font-family: 'Dongle', sans-serif;
-    font-size: 34px;
-    color: #FFFCF6;
-    margin: 20px 100px;
-    line-height: 1.5;
-}
-.contact-info p {
-    margin: 0;
-}
-
-.link {
-    font-family: 'Dongle', sans-serif;
-    font-size: 34px;
-    color: #FFFCF6;
-    text-decoration: none;
-    display: inline-block;
-    transition: color 0.3s ease, transform 0.3s ease;
-}
-
-.link:hover {
-    color: #F5D0D0;
-    transform: scale(1.2);
-}
-
-footer {
+    gap: 10px;
     text-align: center;
-    padding: 30px 20px;
-    margin-top: 60px;
+    color: var(--morango);
+    font-size: 1.1rem;
+    line-height: 1.5rem;
+    padding: 8px 10px;
 }
 
-footer p {
-    font-family: 'Dongle', sans-serif;
-    font-size: 28px;
-    color: #F5D0D0;
-    margin: 0;
+/* ---------- Responsivo ---------- */
+@media (max-height: 900px) { .personagem { --zoom: 5; } }
+@media (max-height: 750px) { .personagem { --zoom: 4; } }
+@media (max-height: 600px) { .personagem { --zoom: 3; } }
+
+@media (max-width: 600px) {
+    .palco {
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+    }
+    .personagem { --zoom: 2; }
+}
+
+@media (max-width: 800px) {
+    .palco2 {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 800px) {
+    .carrossel { padding: 0 20px; }
+    .faixa img { flex: 0 0 100%; }   /* 1 por vez no celular */
 }

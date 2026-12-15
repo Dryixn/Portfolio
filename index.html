@@ -1,136 +1,100 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ana Cristina Teixeira Rocha</title>
+    <meta name="description" content="Portfólio de Ana Cristina">
+    <meta name="theme-color" content="#1C1219">
+    <title>Portfólio Ana Cristina</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
-    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=League+Script&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Dongle&family=League+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Updock&display=swap" rel="stylesheet">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 </head>
-
 <body>
-    <header>
-        <div id="header">
-            <button id="btn-person" data-top>☺</button>
-            <button id="btn-games" data-target="Game-ColoredWitch">Games</button>
-            <button id="btn-Model3D" data-target="phone3D">Model 3D</button>
-            <button id="btn-PixelArt" data-target="MoonPixelArt">Pixel Arts</button>
-            <button id="btn-About" data-target="about">About</button>
-        </div>
-    </header>
+    <main>
+        <section class="secao1">
+            <h1 id="portfolio-titulo">Portfolio</h1>
 
-    <div id="top">
-        <h3 class="portfolio-title">Portfolio</h3>
-        <h1 class="portfolio-subtitle">Ana Cristina Teixeira Rocha</h1>
-    </div>
-
-    <div id="Game-ColoredWitch" class="section">
-        <h2 class="project-title">Colored Witch</h2>
-        <div class="game-description">
-            <img class="project-image" src="Images/Gameplay.png" alt="Gameplay Colored Witch">
-            <p class="description">This game is under development as a first project for FIAP during the 1st semester of the Game Development course. The idea was to create a side-scrolling game and I decided to go with a fantasy theme. The story follows a witch on a journey to transform the world into a more colorful place. She has to defeat enemies and a dark lord, who seeks to make the world more obscure.</p>
-        </div>
-        <div class="more-images-carousel">
-            <div class="track">
-                <img class="more-images" src="Images/Character.png" alt="Character Colored Witch">
-                <img class="more-images" src="Images/Skeleton Colored Witch.png" alt="Enemy Colored Witch">
-                <img class="more-images" src="Images/Bat Colored Witch.png" alt="Enemy Colored Witch">
-                <img class="more-images" src="Images/Spider.png" alt="Enemy Colored Witch">
-                <img class="more-images" src="Images/Logo Definitivo Game Colored Witch.png" alt="Logo Colored Witch">
+            <div class="palco1">
+                <div class="personagem" role="img" aria-label="Minha personagem"></div>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <div id="phone3D" class="section">
-        <h2 class="project-title">Phone 3D Model</h2>
-        <div class="models-grid">
-            <div class="model-container">
+        <section class="secao2">
+            <div class="palco2">
+
+            <div class="texto">
+                <span class="subtitulo">Game under development</span>
+                    <h2>Colorful Witch</h2>
+                    <hr class="linha">
+                    <p>
+                        Project under development. Made in Unity 2D, it's a side-scrolling game where a witch has the mission to bring color back to the world.
+                        On her journey, she must fight enemies in a castle that a wizard cursed and restore its colors. The game is focused on exploration, puzzles, and action,
+                        making the player explore different places in the castle, going back and forth with the mission to defeat the wizard and bring colors back to the world.
+                    </p>
+            </div>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/RyNWjtLvc9A?si=YdRFYR2jbjDgdoYx" title="YouTube video player" frameborder="0" allow="accelerometer; 
+                autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+            </div>
+
+            <nav class="carrossel" aria-label="mais-imagens">
+                <button class="seta esquerda" aria-label="Imagem anterior">&#10094;</button>
+                <div class="faixa">
+                    <img src="Games/Logo Colorful Witch.png" alt="Logo do jogo">
+                    <img src="Games/Capa Menu Colorful Witch.png" alt="Menu inicial do jogo">
+                    <img src="Games/Assests 1 Colorful Witch.png" alt="Assets 1 do jogo">
+                    <img src="Games/Assests 2 Colorful Witch.png" alt="Assets 2 do jogo">
+                    <img src="Games/Assests 3 Colorful Witch.png" alt="Assets 3 do jogo">
+                </div>
+                <button class="seta direita" aria-label="Próxima imagem">&#10095;</button>
+            </nav>
+        </section>
+        <section class="secao3">
+            <div class="palco3">
+                <div class="linhaDem">
+                    <img class="pixelArt" src="Pixel Arts/Capa Menu Jogo Colorful Witch.png" alt="Capa do jogo Colorful Witch">
+                    <img class="pixelArt" src="Pixel Arts/Kitty.png" alt="Arte de um gato em uma janela do windows"> 
+                </div>
+                <hr class="divisao">
+                <div class="linhaDem">
+                    <img class="pixelArt" src="Pixel Arts/Moon.png" alt="Arte da lua, nuvens e estrelas em volta">
+                    <img class="pixelArt" src="Pixel Arts/Nintendo console gray.png" alt="Arte de um console do Nintendo">
+                </div>
+            </div>
+        </section>
+        <section class="secao4">
+            <div class="carrossel3D">
+                <button class="seta esquerda" aria-label="Modelo anterior">&#10094;</button>
+
                 <model-viewer
-                src="Images/phone.glb"
-                alt="The 3D model of a phone"
-                camera-controls
-                auto-rotate
-                touch-action="pan-y"
-                shadow-intensity="1"
-                loading="lazy">
-            </model-viewer>
-            <p class="description">Phone View</p>
+                    id="visor-3d"
+                    alt="Modelo 3D"
+                    camera-controls
+                    touch-action="pan-y"
+                    auto-rotate
+                    shadow-intensity="1">
+                    <div class="carregando" slot="progress-bar">
+                        <div class="barra"></div>
+                    </div>
+                </model-viewer>
+
+                <button class="seta direita" aria-label="Próximo modelo">&#10095;</button>
             </div>
-        <p class="description">This is my first project in blender. I decided to create a phone because it's complicated enough to challenge me for my first 3D modeling experience and I had an idea of a game.</p>
-        </div>
-    </div>
 
-    <div id="helloKitty3D">
-        <h2 class="project-title">Hello Kitty 3D Model</h2>
-        <div class="models-grid">
-            <div class="model-container">
-                <model-viewer
-                src="Images/hello kitty.glb"
-                alt="The 3D model of Hello Kitty"
-                camera-controls
-                auto-rotate
-                touch-action="pan-y"
-                shadow-intensity="1"
-                loading="lazy">
-            </model-viewer>
-            <p class="description">Hello Kitty View</p>
-            </div>
-        <p class="description">This is a personal passion project. I had this idea because I love the Sanrio characters and I wanted to create 3D model of them.</p>
-        </div>
-    </div>
-
-    <div id="CharacterColoredWitch">
-        <h2 class="project-title">Character Colored Witch 3D Model</h2>
-        <div class="models-grid">
-            <div class="model-container">
-                <model-viewer
-                src="Images/ClothCharacter.glb"
-                alt="The 3D model of the Cloth Character of the game Colored Witch"
-                camera-controls
-                auto-rotate
-                touch-action="pan-y"
-                shadow-intensity="1"
-                loading="lazy">
-            </model-viewer>
-            <p class="description">Cloth View</p>
-            </div>
-        <p class="description">This project is 3D model of my character's clothing in the game Colored With. I made it for a FIAP project that I had to transform my character into 3D. I explore the shading mode in blender too and I achieved this result.</p>
-        </div>
-    </div>
-
-    <div id="MoonPixelArt" class="section">
-        <h2 class="project-title">Moon Pixel Art</h2>
-        <div class="pixel-art-description">
-            <img class="pixelArt-image" src="Images/Moon.png" alt="Moon Pixel Art">
-            <p class="description">This is my first pixel art creation. I decided to create a moon because it's simple yet beautiful and helped me improve the shadows in the artwork.</p>
-        </div>
-    </div>
-
-    <div id="KittyPixelArt">
-        <h2 class="project-title">Kitty Pixel Art</h2>
-        <div class="pixel-art-description">
-            <img class="pixelArt-Kitty" src="Images/Kitty.png" alt="Kitty Pixel Art">
-            <p class="description">This is my recent pixel art creation. I decided to create a kitty because I saw a piece of kitty art on the internet and I wanted to make my own version.</p>
-        </div>
-    </div>
-
-    <div id="about" class="section">
-        <h2 class="about-title">About Me</h2>
-        <p class="about-description">My name is Ana Cristina, I am 22 years old and I am a Game Development student at FIAP. I have a passion for creating games and exploring different aspects of game development, including programming, design, art, modelling, texturing, and more. I am constantly seeking to improve my skills and, someday, I want to be able to create a game that people will love and recommend for generations to come.</p>
-        <h1 class="about-subtitle">Contact</h1>
-        <div class="contact-info">
-            <p>Email: contato.anacristinatei@gmail.com</p>
-            <a href="https://www.linkedin.com/in/ana-cristina-teixeira-rocha-380bb82ab/" target="_blank" rel="noopener noreferrer" class="link">Linkedin</a>
-        </div>
-    </div>
-
-    <footer>
-        <p class="footer-text">&copy; <span id="year"></span> Ana Cristina Teixeira Rocha. All rights reserved.</p>
+            <p class="nome-modelo" id="nome-modelo"></p>
+            <p class="contador" id="contador-modelo"></p>
+        </section>
+    </main>
+    <footer class="copyright">
+        <a href="https://www.linkedin.com/in/ana-cristina-teixeira-rocha-380bb82ab/">Linkedin</a>
+        <a href="https://github.com/Dryixn">Github</a>
+        &copy; <span id="ano-atual"></span> Ana Cristina. All rights reserved.
     </footer>
 </body>
 </html>
